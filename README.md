@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.svg" alt="NetSpy network traffic telemetry cover" width="100%"></p>
+
+**Visual guide:** The cover is an editorial project graphic. The packet pipeline below explains the workflow. A new real traffic demo will be added when fresh footage is available.
+
 # 🔍 NetSpy — Network Traffic Analyzer & Protocol Telemetry Suite
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
@@ -40,9 +44,9 @@ flowchart TD
 
 ---
 
-## 📊 Telemetry Preview
+## Evidence Walkthrough
 
-![NetSpy Live Traffic Telemetry HUD](docs/preview.png)
+A future capture will follow one authorized lab session from packet ingestion through DNS/TLS attribution to the final summary. It will identify the interface, filters, and observed output in readable frames.
 
 ---
 
